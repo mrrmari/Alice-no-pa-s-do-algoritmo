@@ -1,0 +1,141 @@
+/*FONTES*/
+@import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap');
+
+/*VARIÁVEIS*/
+:root {
+    --cor-fundo: #0a0a0a;
+    --cor-primaria: #6c63ff;
+    --cor-secundaria: #8a7dff;
+    --cor-texto: #f1f1f1;
+    --cor-glitch: #ff004c;
+}
+
+/*BASE*/
+body {
+    margin: 0;
+    font-family: 'Space Mono', monospace;
+    background: radial-gradient(circle, #111, #000);
+    color: var(--cor-texto);
+    overflow-x: hidden;
+}
+
+/*textura de fundo*/
+body::before {
+    content: "";
+    position: fixed;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+    animation: mover 20s linear infinite;
+    z-index: -1;
+}
+
+/*HEADER*/
+header {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-family: 'Comic Relief', sans-serif;
+    letter-spacing: 2px;
+}
+
+/*MAIN TÚNEL*/
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 80px;
+    min-height: 100vh;
+    text-align: center;
+}
+
+/* animação de queda */
+@keyframes tunel {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(0.9) translateY(200px);
+        filter: blur(3px);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+main.caindo {
+    animation: tunel 1s ease;
+}
+
+/*escurecimento*/
+body.escuro::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: black;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/*SESSÕES*/
+section {
+    background: rgba(20, 20, 40, 0.8);
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 30px;
+    width: 90%;
+    max-width: 500px;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+section:hover {
+    transform: scale(1.02);
+    border-color: var(--cor-primaria);
+}
+
+/*BOTÕES*/
+button {
+    background: linear-gradient(135deg, #6c63ff, #8a7dff);
+    border: none;
+    color: #fff;
+    padding: 12px 22px;
+    margin: 10px;
+    cursor: pointer;
+    font-family: 'Space Mono', monospace;
+    letter-spacing: 1px;
+    font-size: 14px;
+    border-radius: 4px;
+    box-shadow: 0 0 10px rgba(108, 99, 255, 0.4);
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05) skewX(-3deg);
+    box-shadow: 0 0 20px rgba(108, 99, 255, 0.7);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/*botão fugindo*/
+.fugir {
+    position: absolute;
+}
+
+h1,
+h2 {
+    font-family: 'Comic Relief', sans-serif;
+}
+
+section p {
+    opacity: 0.8;
+    font-style: italic;
+}

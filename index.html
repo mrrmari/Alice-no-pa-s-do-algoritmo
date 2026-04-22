@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Alice no País dos Algoritmos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Bem-vindo ao lugar onde suas escolhas não são suas.</h1>
+        <p>Alice caiu em um mundo estranho. Você também. Só que aqui… não existe saída óbvia.</p>
+    </header>
+
+    <main>
+        <section id="s1">
+            <h2>Uma experiência interativa onde Alice não cai na toca do coelho…</h2>
+            <p>Ela cai dentro da internet, do algoritmo e da própria mente.<br>
+                Afinal,você está usando a internet… ou ela está usando você?</p>
+            <button data-proximo="s2">EU ESTOU USANDO A INTERNET</button>
+            <button data-proximo="s2">A INTERNET ESTÁ ME USANDO</button>
+        </section>
+
+        <section id="s2">
+            <h3>Você quer entrar na internet… ou já entrou?</h3>
+            <button data-proximo="s3">QUERO ENTRAR NA INTERNET</button>
+            <button data-proximo="s3">JÁ ESTOU NAVEGANDO NA INTERNET</button>
+        </section>
+
+        <section id="s3">
+            <h3>Aceitar todos os cookies?</h3>
+            <button data-proximo="s4">ACEITAR</button>
+        </section>
+
+        <section id="s4">
+            <h3>Você é um robô?</h3>
+            <button data-proximo="s5">ESPERO QUE NÃO</button>
+            <button data-proximo="s5">TALVEZ EU SEJA</button>
+        </section>
+
+        <section id="s5">
+            <h3>Você aceita ser observado?</h3>
+            <button data-proximo="s6">SIM</button>
+            <button data-proximo="s6">ACEITO</button>
+        </section>
+
+        <section id="s6">
+            <h3>Quem… é… você no mundo virtual?</h3>
+            <button data-proximo="s7">NÃO SEI MAIS DIZER</button>
+            <button data-proximo="s7">SOU O QUE CONSUMO</button>
+
+        </section>
+
+        <section id="s7">
+            <h3>Sobre as escolhas... Você escolhe… ou é escolhido?</h3>
+            <button data-proximo="s8">EU PENSO QUE ESCOLHO</button>
+            <button data-proximo="s8">EU SOU ESCOLHIDO</button>
+
+            <h3>Você controla o site… ou o site controla você?</h3>
+            <button data-proximo="s8">EU CONTROLO O SITE</button>
+            <button data-proximo="s8">O SITE ME CONTROLA</button>
+        </section>
+
+        <section id="s8">
+            <h3>Você ainda consegue focar?</h3>
+            <button data-proximo="s9">NÃO TENHO MAIS FOCO</button>
+
+            <h3>Quantas coisas você começou… mas nunca terminou?</h3>
+            <button data-proximo="s9">SEMPRE TERMINO O QUE COMEÇO</button>
+            <button data-proximo="s9">MUITAS</button>
+        </section>
+
+        <section id="s9">
+            <h3>Quanto tempo você perdeu sendo vítima do algoritmo?</h3>
+            <button data-proximo="s10">PERDI MUITO TEMPO</button>
+            <!--if perdi muito tempo - reduzir o consumo-->
+            <button data-proximo="s10">NUNCA PERCEBI O TEMPO PASSAR</button>
+            <!--if nunca percebi o tempo passar - consumir mais-->
+        </section>
+
+        <section id="s10">
+            <button data-proximo="s11">CONSUMIR MAIS</button>
+            <button data-proximo="s11">REDUZIR O CONSUMO</button>
+        </section>
+
+        <section id="s11">
+            <h3>Isso é real… ou recomendado?</h3>
+            <button data-proximo="s12">REAL</button><!--If real - corrigir reealidade-->
+            <button data-proximo="s12">RECOMENDADO</button> <!--If recomendado - portas-->
+        </section>
+
+        <section id="s12">
+            <button data-proximo="s13">CORRIGIR REALIDADE</button>
+        </section>
+
+        <section id="s13">
+            <h3>O que você consome?</h3>
+            <button data-proximo="s14">CONTEÚDO QUE VOCÊ GOSTA</button> <!--porta 1-->
+            <button data-proximo="s15">CONTEÚDO QUE TE PRENDE</button><!--Porta 2-->
+        </section>
+
+        <section id="s14">
+            <!--if conteúdo que você gosta-->
+            <h3>QUEM VOCÊ SE TORNOU?</h3>
+            <p>VOCÊ VIROU DADO<br>
+                VOCÊ ALIMENTA O ALGORITMO<br></p>
+            <button data-proximo="s16">CONTINUAR</button>
+        </section>
+
+        <section id="s15">
+            <!--if conteúdo que te prende-->
+            <h3>QUEM VOCÊ SE TORNOU?</h3>
+            <p>VOCÊ TENTA ENTENDER, MAS CONTINUA PRESO.<br>
+                VOCÊ SE TORNOU PARTE DO SISTEMA</p>
+            <button data-proximo="s16">CONTINUAR</button>
+        </section>
+
+        <section id="s16" class="sessao-final">
+            <h2>Alice também tentou fugir dos algoritmos... Mas deixou algo para trás!</h2>
+            <h3>VOCÊ.</h3>
+            <p>Você não caiu na toca…</p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
